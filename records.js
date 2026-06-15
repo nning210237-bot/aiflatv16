@@ -1,0 +1,3 @@
+
+import {uid,saveCase,getCase,caseIds,storageInfo} from "./_store.js";
+export default async function handler(req,res){try{if(req.method==="GET"){const ids=await caseIds(req.query.topic);const cases=[];for(const id of ids){const c=await getCase(id);if(c)cases.push(c)}return res.json({ok:true,cases,storage:storageInfo()})}if(req.method==="POST"){const b=req.body||{};const c={...b,id:b.id||uid("case"),createdAt:b.createdAt||Date.now(),updatedAt:Date.now()};await saveCase(c);return res.json({ok:true,case:c,storage:storageInfo()})}res.status(405).json({ok:false,error:"Method not allowed"})}catch(e){res.status(500).json({ok:false,error:e.message,storage:storageInfo()})}}

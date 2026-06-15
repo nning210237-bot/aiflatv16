@@ -1,0 +1,16 @@
+# TeachFlow AI V20 Voice + Prompt + Trend
+
+功能：
+- 語音對話：瀏覽器 Web Speech API（Chrome/Edge較佳）
+- AI聲音依個案 voiceGender 傾向選男女聲；實際音色取決於裝置
+- 教師可編輯分數與評語
+- 教師可封存或永久刪除紀錄
+- 同一學員同主題/教案可產生趨勢圖
+- Prompt中心可新增、編輯、刪除Prompt
+- 保留自主練習與教師QR課堂
+
+環境變數：
+OPENAI_API_KEY
+OPENAI_MODEL=gpt-4.1-mini
+KV_REST_API_URL
+KV_REST_API_TOKEN

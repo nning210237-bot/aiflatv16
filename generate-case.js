@@ -1,0 +1,1 @@
+import {TOPICS,MODES,PROMPT_CATEGORIES} from "./_constants.js"; export default async function handler(req,res){res.json({ok:true,topics:TOPICS,modes:MODES,promptCategories:PROMPT_CATEGORIES})}
